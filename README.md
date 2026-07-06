@@ -62,7 +62,7 @@
 | [AWS Learning](https://github.com/4bdullahfaisal/AWS-Learning) | EC2, S3, VPC, security groups, static website hosting, and cloud networking |
 
 ---
-
+<!--
 ## GitHub Stats
 
 
@@ -71,9 +71,7 @@
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=4bdullahfaisal&theme=tokyonight&hide_border=true)
 
 </div>
-
-
----
+-->
 
 
 ## Contribution Graph
