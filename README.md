@@ -35,7 +35,8 @@
 - CI/CD: GitLab basics (installation, runner concepts)
 
 ---
-## Tech Stack
+
+### Tech Stack
 
 <div align="center">
   
@@ -45,6 +46,10 @@
 ### Containers & Orchestration
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
+### CI/CD
+
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+
 ### OS & Scripting
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
@@ -52,6 +57,7 @@
 
 ### Version Control
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
 
 <div/>
   
