@@ -25,11 +25,15 @@
 
 ## What I'm Learning & Working On
 
-- **Linux Administration** - (RHCSA path) user management, permissions, processes, storage, LVM, systemd, firewall
-- **AWS** - EC2, S3, VPC, IAM, Auto Scaling, Load Balancers
-- **Docker & Containerization** - containerizing apps, Dockerfiles, images
-- **DevOps Tools** - Git, GitHub Actions (CI/CD), Ansible
-- **Networking for DevOps** - OSI model, ip addressing, subnetting, DNS, VPNs, troubleshooting
+- Linux Administration: User/group management, file permissions, process monitoring, cron, systemctl
+- Networking: OSI model, TCP/IP, ports, IP addressing, subnetting, DNS basics
+- Cloud & AWS: EC2, S3, VPC basics, static website hosting
+- Scripting: Bash scripting basics (automation, variables, loops)
+- Version Control: Git, GitHub (clone, add, commit, push, branch, merge)
+- Virtualization: VirtualBox, Oracle Linux
+- Containerization: Docker (images, containers, volumes, Docker Compose)
+- CI/CD: GitLab basics (installation, runner concepts)
+
 ---
 ## Tech Stack
 
