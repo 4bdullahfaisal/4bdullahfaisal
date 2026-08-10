@@ -6,7 +6,7 @@
 
 ###
 
-<h5 align="center">DevOps Engineer · Linux · AWS · RHCSA · Cloud · Networking </h5>
+<h5 align="center">DevOps Engineer · Linux · AWS · CI/CD · Cloud · Networking </h5>
 
 
 ###
@@ -15,8 +15,8 @@
   
 ![Profile Views](https://komarev.com/ghpvc/?username=4bdullahfaisal&color=red&style=flat)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/4bdullahfaisal)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://x.com/4bdullahfaisal)
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:dev.abdullahfaisal@gmail.com)
+[![X](https://img.shields.io/badge/X-Follow-00000F?style=flat&logo=twitter&logoColor=white)](https://x.com/4bdullahfaisal)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-FF0000?style=flat&logo=gmail&logoColor=white)](mailto:dev.abdullahfaisal@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/4bdullahfaisal)
 
 </div>
