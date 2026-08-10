@@ -45,6 +45,7 @@
 
 ### Containers & Orchestration
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 
 ### CI/CD
 
