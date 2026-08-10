@@ -32,7 +32,7 @@
 - Version Control: Git, GitHub (clone, add, commit, push, branch, merge)
 - Virtualization: VirtualBox, Oracle Linux
 - Containerization: Docker (images, containers, volumes, Docker Compose)
-- CI/CD: GitLab basics (installation, runner concepts)
+- CI/CD: GitLab basics (installation, runner concepts, ci/cd pipline)
 
 ---
 
@@ -63,27 +63,6 @@
 <div/>
   
 ---
-
-## My Learning Repositories
-
-| Repository | Description |
-|------------|-------------|
-| [Linux System Administration](https://github.com/4bdullahfaisal/Linux-System-Administration) | Complete hands-on Linux notes: user/group management, permissions, processes, cron, storage, LVM, and more |
-| [Networking Fundamentals](https://github.com/4bdullahfaisal/Networking-Fundamentals) | Networking fundamentals: OSI model, subnetting, DNS, DHCP, firewalls, VPNs, troubleshooting tools |
-| [AWS Learning](https://github.com/4bdullahfaisal/AWS-Learning) | EC2, S3, VPC, security groups, static website hosting, and cloud networking |
-
----
-<!--
-## GitHub Stats
-
-
-<div align="center">
-  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=4bdullahfaisal&theme=tokyonight&hide_border=true)
-
-</div>
--->
-
 
 ## Contribution Graph
 
