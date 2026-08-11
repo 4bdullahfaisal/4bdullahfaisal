@@ -6,7 +6,7 @@
 
 ###
 
-<h5 align="center">DevOps Engineer · Linux · AWS · CI/CD · Cloud · Networking </h5>
+<h5 align="center">DevOps Engineer · Linux · Python · AWS · CI/CD · Cloud · Networking </h5>
 
 
 ###
