@@ -13,7 +13,8 @@
 
 <div align="center">
   
-[![Profile Views](https://komarev.com/ghpvc/?username=4bdullahfaisal&color=red&style=flat)
+  
+![Profile Views](https://komarev.com/ghpvc/?username=4bdullahfaisal&color=red&style=flat)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/4bdullahfaisal)
 [![X](https://img.shields.io/badge/X-Follow-00000F?style=flat&logo=twitter&logoColor=white)](https://x.com/4bdullahfaisal)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-FF0000?style=flat&logo=gmail&logoColor=white)](mailto:dev.abdullahfaisal@gmail.com)
