@@ -67,13 +67,12 @@
 <div/>
   
 ---
-
+<!--
 ## Contribution Graph
 
 ![GitHub Contributions](https://github-readme-activity-graph.vercel.app/graph?username=4bdullahfaisal&theme=tokyo-night&hide_border=true&area=true)
 
 
-<!--
 <p align="center">
   <p> REAL DAY ONE </p>
 </p>
